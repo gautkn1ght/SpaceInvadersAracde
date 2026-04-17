@@ -21,15 +21,15 @@ namespace SpaceInvadersArcade
             get { return Math.Sqrt((x * x) + (y * y)); }
         }
 
-        public static Vecteur2D sumVector(Vecteur2D vector2) { return new Vecteur2D(this.x + vector2.x, this.y + vector2.y); }
+        public Vecteur2D sumVector(Vecteur2D vector2) { return new Vecteur2D(this.x + vector2.x, this.y + vector2.y); }
 
-        public static Vecteur2D subtractVector(Vecteur2D vector2) { return new Vecteur2D(this.x - vector2.x, this.y - vector2.y); }
+        public Vecteur2D subtractVector(Vecteur2D vector2) { return new Vecteur2D(this.x - vector2.x, this.y - vector2.y); }
 
-        public static Vecteur2D decrementVector() { return new Vecteur2D(this.x - 1, this.y - 1); }
+        public Vecteur2D decrementVector() { return new Vecteur2D(this.x - 1, this.y - 1); }
 
-        public static Vecteur2D multiplyVector(double scale) { return new Vecteur2D(scale * this.x, scale * this.y); }
+        public Vecteur2D multiplyVector(double scale) { return new Vecteur2D(scale * this.x, scale * this.y); }
 
-        public static Vecteur2D divideVector(double scale)
+        public Vecteur2D divideVector(double scale)
         {
             if (scale == 0)
             {

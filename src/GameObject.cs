@@ -1,10 +1,12 @@
-﻿namespace SpaceInvadersArcade
+﻿using System.Drawing;
+
+namespace SpaceInvadersArcade
 {
-    public class GameObject
+    public abstract class GameObject
     {
         public Vecteur2D Position {  get; set; }
         public int Vies { get; set; }
-        public Bitmap Sprire { get; set; }
+        public Bitmap Sprite { get; set; }
 
         public bool EstVivant => Vies > 0;
 
@@ -12,7 +14,7 @@
         {
             this.Position = position;
             this.Vies = vies;
-            this.Sprire = sprite;
+            this.Sprite = sprite;
         }
 
         public abstract void Update(double deltaTime);
